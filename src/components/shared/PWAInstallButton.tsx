@@ -23,11 +23,12 @@ export const PWAInstallButton: React.FC<{ compact?: boolean }> = ({ compact = fa
       <Button
         variant="outline"
         size="sm"
+        title="Install ShopFlow App"
         onClick={() => void install()}
         className="border-violet-200 text-violet-700 hover:bg-violet-50 dark:border-violet-800 dark:text-violet-300 dark:hover:bg-violet-950/60"
       >
         <Download className="h-4 w-4" />
-        {!compact && <span>Install App</span>}
+        <span className={compact ? 'hidden sm:inline' : ''}>Install App</span>
       </Button>
     );
   }
