@@ -1,0 +1,10 @@
+{
+  "name": "ShopFlow",
+  "description": "Personal inventory management and Point of Sale (POS) PWA for general provision stores with barcode scanning, digital receipts, and offline multi-device sync.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
