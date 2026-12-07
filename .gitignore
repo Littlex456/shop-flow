@@ -1,8 +1,50 @@
+# Dependencies & lockfiles
 node_modules/
+bun.lock
+
+# Build & local dev outputs
 build/
 dist/
+dev-dist/
 coverage/
-.DS_Store
+.vite/
+.vercel/
+
+# Logs & OS files
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets (includes .env, .env.local, .env.example)
+.env
 .env*
-!.env.example
+*.env
+*.local
+
+# Private keys, certificates & credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*serviceAccount*
+*service-account*
+*credentials*.json
+
+# Firebase / Database configuration, keys, URLs & internal schemas
+firebase-applet-config.json
+firebase-blueprint.json
+firebase-debug.log*
+firestore-debug.log*
+.firebase/
+firestore.rules
+DRAFT_firestore.rules
+firestore.rules.test.ts
+security_spec.md
+
+# AI Studio & Gemini metadata
+.aistudio/
+metadata.json
